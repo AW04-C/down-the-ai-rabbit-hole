@@ -1,0 +1,94 @@
+=== Expected value per choice (Money Time Privacy Trust Fair | net) ===
+S 1 Down the Rabbit Hole
+      A [  2.00   1.00  -3.00   0.00   0.00] net   0.00
+      B [  0.00  -1.00  -1.00   1.00   0.00] net  -1.00
+      C [ -1.00  -2.00   0.00   1.00   0.00] net  -2.00
+S 2 The White Rabbit's Race
+      A [ -2.33   2.00  -1.00   0.00   0.00] net  -1.33
+      B [  0.00  -1.00   0.00   1.00   0.00] net   0.00
+      C [  2.00  -2.00   0.00   0.00   0.00] net   0.00
+S 3 The Cheshire Cat's Advice
+      A [ -1.50   2.00   0.00  -1.00   0.00] net  -0.50
+      B [  0.00  -1.00   0.00   2.00   0.00] net   1.00
+      C [ -1.00  -2.00   0.00   1.00   0.00] net  -2.00
+S 4 The Mad Hatter's Tea Party
+      A [ -1.00   1.00   0.00   0.00  -2.00] net  -2.00
+      B [  2.00  -1.00  -1.00   0.00   0.00] net   0.00
+      C [ -1.00  -1.00   0.00   1.00   3.00] net   2.00
+S 5 The Pool of Tears
+      A [ -0.75   2.00   0.00  -1.00   0.00] net   0.25
+      B [  0.00  -2.00   0.00   2.00   1.00] net   1.00
+      C [ -1.00   1.00   0.00  -1.00  -1.00] net  -2.00
+S 6 Tweedledum and Tweedledee
+      A [ -1.50   1.00   0.00   0.50   0.00] net   0.00
+      B [  0.00  -1.00   0.00   2.00   0.00] net   1.00
+      C [  0.00   1.00   0.00  -2.00  -1.00] net  -2.00
+S 7 The Queen of Hearts' Court
+      A [ -2.00   1.00   0.00  -1.00   0.00] net  -2.00
+      B [  0.50  -2.00   0.00   1.00   2.00] net   1.50
+      C [  0.50   0.00  -2.00  -1.00  -1.00] net  -3.50
+S 8 The Duchess's Kitchen
+      A [  2.00   2.00  -1.00  -1.00  -1.00] net   1.00
+      B [  1.00  -1.00  -1.00   1.00   0.00] net   0.00
+      C [  0.00  -3.00   0.00   1.00   0.00] net  -2.00
+S 9 The Garden of Live Flowers
+      A [  2.00   0.00  -2.00   0.00  -1.00] net  -1.00
+      B [ -1.00   0.00   0.00   1.00   1.00] net   1.00
+      C [  1.00  -1.00  -1.00   0.00   0.00] net  -1.00
+S10 The Looking-Glass Pension
+      A [  1.00   1.00  -1.00   0.00   0.00] net   1.00
+      B [ -0.67  -1.00  -1.00   2.00   0.00] net  -0.67
+      C [ -2.00   1.00   0.00   0.00   0.00] net  -1.00
+
+Across all 30 choices: mean net EV -0.475  min -3.50  max 2.00
+
+=== Per-station spread of net EV (a station where one option dominates is unbalanced) ===
+S 1    0.00   -1.00   -2.00   spread 2.00
+S 2   -1.33    0.00    0.00   spread 1.33
+S 3   -0.50    1.00   -2.00   spread 3.00   <-- one option clearly best/worst
+S 4   -2.00    0.00    2.00   spread 4.00   <-- one option clearly best/worst
+S 5    0.25    1.00   -2.00   spread 3.00   <-- one option clearly best/worst
+S 6    0.00    1.00   -2.00   spread 3.00   <-- one option clearly best/worst
+S 7   -2.00    1.50   -3.50   spread 5.00   <-- one option clearly best/worst
+S 8    1.00    0.00   -2.00   spread 3.00   <-- one option clearly best/worst
+S 9   -1.00    1.00   -1.00   spread 2.00
+S10    1.00   -0.67   -1.00   spread 2.00
+
+=== Tag availability (stations offering the tag) ===
+  AI-C  7
+  AI-E  8
+  AI-V  7
+  D-D   8
+  D-S   8
+  O-F   2   <-- thin: cannot discriminate
+  O-I   3
+  P-G   1   <-- thin: cannot discriminate
+  P-O   2   <-- thin: cannot discriminate
+  R-A   8
+  R-R   7
+
+=== Per-currency total swing available ===
+  money    worst   -3.3   best   21.5   (start 10)
+  time     worst   -7.0   best   23.0   (start 10)
+  privacy  worst   -1.0   best   10.0   (start 10)
+  trust    worst    4.0   best   24.0   (start 10)
+  fair     worst    3.0   best   17.0   (start 10)
+
+=== Archetype reachability ===
+  always A  -> The White Rabbit Household
+  always B  -> The Caterpillar Household
+  always C  -> The Queen of Hearts Household
+  random play (n=20000):
+    alice        40.5%
+    cheshire     20.1%
+    gryphon      11.0%
+    caterpillar  10.3%
+    queen        9.6%
+    rabbit       8.4%
+
+=== Targeted play: can a family deliberately land each archetype? ===
+  aiming for rabbit       -> rabbit  (AAAAAAAAAA)
+  aiming for caterpillar  -> caterpillar  (BBBABBBBCB)
+  aiming for queen        -> queen  (CCCCCCACBC)
+  aiming for cheshire     -> rabbit  (AAABAACAAA)
+  aiming for gryphon      -> gryphon  (AAACAABAAA)

@@ -1,0 +1,108 @@
+PASS title: "Press Button to Start", as in the reference
+PASS title: blank round start button, labelled Start for screen readers
+PASS title: no Time Remaining counter (attract screen)
+PASS synthwave backdrop is drawn
+PASS rules open with "What is the game about?"
+PASS rules: "How to play?" and "Now, press YES to continue!"
+PASS rules: blue Yes, red No
+PASS rules: faint "Time Remaining" counter, as in the reference
+PASS Y key continues to the consent notice
+PASS Y key agrees; household setup opens
+PASS household reads "2 adults + 1 teen + 1 grandparent"
+PASS entry: locked until every dot is placed
+PASS entry: unlocks when all four dots are placed
+PASS S1: character medallion shown
+PASS S1: unanimous vote goes straight to the stamp
+PASS moves on to station 2
+PASS S2: character medallion shown
+PASS S2: split starts the 90-second negotiation
+PASS S3: character medallion shown
+PASS S3: split starts the 90-second negotiation
+PASS S4: character medallion shown
+PASS S4: unanimous vote goes straight to the stamp
+PASS S5: character medallion shown
+PASS S5: split starts the 90-second negotiation
+PASS S5: 40-second hold runs, idle counter paused
+PASS S6: character medallion shown
+PASS S6: unanimous vote goes straight to the stamp
+PASS S7: character medallion shown
+PASS S7: split starts the 90-second negotiation
+PASS S7: lead rule names "the parents" (two adults)
+PASS S8: character medallion shown
+PASS S8: unanimous vote goes straight to the stamp
+PASS S9: character medallion shown
+PASS S9: split starts the 90-second negotiation
+PASS S10: character medallion shown
+PASS S10: unanimous vote goes straight to the stamp
+PASS S2: fee card private to the parents
+PASS S6: "which call was real" private to the teenager
+PASS S9: 7-year retention private to the parents
+PASS reaches the Looking-Glass Hall
+PASS hall: reference-style dial with pointer
+PASS hall: "You took the calibrated path 57% of the time."
+PASS hall: archetype header "The Gryphon Household"
+PASS hall: "split on 5 of 10 stations"
+PASS exit: each person's shift shown
+PASS typing y, n, a in the reflection box does not press buttons
+PASS Y drops the passport: "Saving your responses."
+PASS facilitator: wrong PIN refused
+PASS facilitator: 1 passport
+PASS CSV: 63 columns
+PASS CSV: choices and splits match play
+PASS CSV: who voted what (P1:A P2:B T1:C G1:A)
+PASS CSV: chance cards recorded only where drawn
+PASS CSV: generation means
+PASS CSV: reflection intact
+PASS facilitator: "Save results file" saves the same CSV as a file (wonderland-results-2026-10-13-1647.csv)
+PASS facilitator: button confirms where the file went
+PASS keyboard: arrow keys place a dot on the line
+PASS solo S1: no private vote
+PASS solo S2: no private vote
+PASS S2 C: FOMO card read aloud
+PASS solo S3: no private vote
+PASS solo S4: no private vote
+PASS solo S5: no private vote
+PASS S5 A: 4-card deck, key 4 draws the fourth
+PASS solo S6: no private vote
+PASS solo S7: no private vote
+PASS solo S8: no private vote
+PASS solo S9: no private vote
+PASS S9 with no parent: retention shown on the shared card
+PASS solo S10: no private vote
+PASS S10 C: inflation card stamped each round
+PASS keyboard-only run reaches the hall
+PASS solo hall: no split record
+PASS N at the ballot box saves nothing
+PASS storage still empty after declining
+PASS double-click on a choice commits once
+PASS double-click on Next moves one station and casts nothing
+PASS facilitator opened mid-game returns to the same station
+PASS R key resets to the start screen, as in the reference
+PASS 12-player household: all 12 private votes tallied
+PASS all-B lands on the Caterpillar Household
+PASS storage failure is reported honestly, not as saved
+PASS S2: both vote A before the sand runs out
+PASS S2: sand runs out on the tally; A becomes sold out
+PASS S2: household recommits B
+PASS S3: after 90 seconds, "Time's up: the parent decides"
+PASS S3: timeout recorded for the CSV ran_out column
+PASS idle: "Still in Wonderland?" after 150 seconds
+PASS idle: resets to the start 20 seconds later
+PASS idle: abandoned game saved nothing
+PASS phone: no sideways scroll on title, station, outcome (390/390/390)
+PASS PIN: opens, page behind goes inert, PIN box has focus
+PASS PIN: Tab stays out of the page behind (pinOpen, pinCancel)
+PASS PIN: Escape closes it and focus returns to the Facilitator button
+PASS PIN: tapping outside the box closes it
+PASS PIN: tapping inside the box keeps it open
+PASS PIN: wrong PIN is refused and the box stays up
+PASS PIN: game shortcuts do nothing while the box is up
+PASS PIN: right PIN opens the facilitator panel with the page live again
+PASS PIN: a forgotten PIN box closes itself after a minute
+PASS PIN: a kiosk reset never leaves the PIN box up
+PASS idle: "Still in Wonderland?" covers an inert page
+PASS idle: any key dismisses it and focus goes back where it was
+PASS idle: the dismissing key does not cast a vote
+PASS idle: a tap dismisses it without pressing what was underneath
+
+106 of 106 pass; page errors: none

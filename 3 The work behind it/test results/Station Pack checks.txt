@@ -1,0 +1,350 @@
+1. Currency deltas and tags, read straight from the md tables
+  PASS  md has 10 stations (found 10)
+  PASS  station 1 present in game
+  PASS  station 1: md table has 3 choices
+  PASS  S1A money: md 2, game 2  [md cell: +2]
+  PASS  S1A time: md 1, game 1  [md cell: +1]
+  PASS  S1A privacy: md -3, game -3  [md cell: −3]
+  PASS  S1A trust: md 0, game 0  [md cell: 0]
+  PASS  S1A fair: md 0, game 0  [md cell: 0]
+  PASS  S1A tags: md AI-E,P-O,D-S, game AI-E,P-O,D-S
+  PASS  S1B money: md 0, game 0  [md cell: 0]
+  PASS  S1B time: md -1, game -1  [md cell: −1]
+  PASS  S1B privacy: md -1, game -1  [md cell: −1]
+  PASS  S1B trust: md 1, game 1  [md cell: +1]
+  PASS  S1B fair: md 0, game 0  [md cell: 0]
+  PASS  S1B tags: md AI-C,D-D, game AI-C,D-D
+  PASS  S1C money: md -1, game -1  [md cell: −1]
+  PASS  S1C time: md -2, game -2  [md cell: −2]
+  PASS  S1C privacy: md 0, game 0  [md cell: 0]
+  PASS  S1C trust: md 1, game 1  [md cell: +1]
+  PASS  S1C fair: md 0, game 0  [md cell: 0]
+  PASS  S1C tags: md AI-V,R-A, game AI-V,R-A
+  PASS  station 2 present in game
+  PASS  station 2: md table has 3 choices
+  PASS  S2A money: md -2, game -2  [md cell: −2 🎴 (draw: 1 in 3 chance of a missed payment, −1]
+  PASS  S2A time: md 2, game 2  [md cell: +2]
+  PASS  S2A privacy: md -1, game -1  [md cell: −1]
+  PASS  S2A trust: md 0, game 0  [md cell: 0]
+  PASS  S2A fair: md 0, game 0  [md cell: 0]
+  PASS  S2A tags: md R-R,D-S,AI-E, game R-R,D-S,AI-E
+  PASS  S2B money: md 0, game 0  [md cell: 0]
+  PASS  S2B time: md -1, game -1  [md cell: −1]
+  PASS  S2B privacy: md 0, game 0  [md cell: 0]
+  PASS  S2B trust: md 1, game 1  [md cell: +1]
+  PASS  S2B fair: md 0, game 0  [md cell: 0]
+  PASS  S2B tags: md D-D, game D-D
+  PASS  S2C money: md 2, game 2  [md cell: +2]
+  PASS  S2C time: md -2, game -2  [md cell: −2 (you wait weeks; a "FOMO card" is read aloud)]
+  PASS  S2C privacy: md 0, game 0  [md cell: 0]
+  PASS  S2C trust: md 0, game 0  [md cell: 0]
+  PASS  S2C fair: md 0, game 0  [md cell: 0]
+  PASS  S2C tags: md R-A, game R-A
+  PASS  station 3 present in game
+  PASS  station 3: md table has 3 choices
+  PASS  S3A money: md 0, game 0  [md cell: 🎴 draw: 50% the vanished paragraph was the import]
+  PASS  S3A time: md 2, game 2  [md cell: +2]
+  PASS  S3A privacy: md 0, game 0  [md cell: 0]
+  PASS  S3A trust: md -1, game -1  [md cell: −1]
+  PASS  S3A fair: md 0, game 0  [md cell: 0]
+  PASS  S3A tags: md AI-E,R-R,D-S, game AI-E,R-R,D-S
+  PASS  S3B money: md 0, game 0  [md cell: 0]
+  PASS  S3B time: md -1, game -1  [md cell: −1]
+  PASS  S3B privacy: md 0, game 0  [md cell: 0]
+  PASS  S3B trust: md 2, game 2  [md cell: +2]
+  PASS  S3B fair: md 0, game 0  [md cell: 0]
+  PASS  S3B tags: md AI-C,D-D, game AI-C,D-D
+  PASS  S3C money: md -1, game -1  [md cell: −1 (fee)]
+  PASS  S3C time: md -2, game -2  [md cell: −2]
+  PASS  S3C privacy: md 0, game 0  [md cell: 0]
+  PASS  S3C trust: md 1, game 1  [md cell: +1]
+  PASS  S3C fair: md 0, game 0  [md cell: 0]
+  PASS  S3C tags: md AI-V,R-A, game AI-V,R-A
+  PASS  station 4 present in game
+  PASS  station 4: md table has 3 choices
+  PASS  S4A money: md -1, game -1  [md cell: −1]
+  PASS  S4A time: md 1, game 1  [md cell: +1]
+  PASS  S4A privacy: md 0, game 0  [md cell: 0]
+  PASS  S4A trust: md 0, game 0  [md cell: 0]
+  PASS  S4A fair: md -2, game -2  [md cell: −2]
+  PASS  S4A tags: md O-I,D-S, game O-I,D-S
+  PASS  S4B money: md 2, game 2  [md cell: +2]
+  PASS  S4B time: md -1, game -1  [md cell: −1]
+  PASS  S4B privacy: md -1, game -1  [md cell: −1]
+  PASS  S4B trust: md 0, game 0  [md cell: 0]
+  PASS  S4B fair: md 0, game 0  [md cell: 0 (you escaped; the system remains)]
+  PASS  S4B tags: md O-I,R-R, game O-I,R-R
+  PASS  S4C money: md -1, game -1  [md cell: −1]
+  PASS  S4C time: md -1, game -1  [md cell: −1]
+  PASS  S4C privacy: md 0, game 0  [md cell: 0]
+  PASS  S4C trust: md 1, game 1  [md cell: +1]
+  PASS  S4C fair: md 3, game 3  [md cell: +3]
+  PASS  S4C tags: md O-F,AI-V, game O-F,AI-V
+  PASS  station 5 present in game
+  PASS  station 5: md table has 3 choices
+  PASS  S5A money: md 0, game 0  [md cell: 🎴 draw: 1 in 4 cards say it *was* actually fraud ]
+  PASS  S5A time: md 2, game 2  [md cell: +2]
+  PASS  S5A privacy: md 0, game 0  [md cell: 0]
+  PASS  S5A trust: md -1, game -1  [md cell: −1]
+  PASS  S5A fair: md 0, game 0  [md cell: 0]
+  PASS  S5A tags: md D-S,R-R, game D-S,R-R
+  PASS  S5B money: md 0, game 0  [md cell: 0]
+  PASS  S5B time: md -2, game -2  [md cell: −2]
+  PASS  S5B privacy: md 0, game 0  [md cell: 0]
+  PASS  S5B trust: md 2, game 2  [md cell: +2]
+  PASS  S5B fair: md 1, game 1  [md cell: +1]
+  PASS  S5B tags: md D-D,AI-C, game D-D,AI-C
+  PASS  S5C money: md -1, game -1  [md cell: −1 (rebooking fee)]
+  PASS  S5C time: md 1, game 1  [md cell: +1]
+  PASS  S5C privacy: md 0, game 0  [md cell: 0]
+  PASS  S5C trust: md -1, game -1  [md cell: −1]
+  PASS  S5C fair: md -1, game -1  [md cell: −1 (grandparent's autonomy overridden)]
+  PASS  S5C tags: md AI-E,R-A, game AI-E,R-A
+  PASS  station 6 present in game
+  PASS  station 6: md table has 3 choices
+  PASS  S6A money: md 0, game 0  [md cell: 🎴 draw: 50% clone → −3; 50% real → +1 Trust]
+  PASS  S6A time: md 1, game 1  [md cell: +1]
+  PASS  S6A privacy: md 0, game 0  [md cell: 0]
+  PASS  S6A trust: md 0, game 0  [md cell: (see card)]
+  PASS  S6A fair: md 0, game 0  [md cell: 0]
+  PASS  S6A tags: md R-R,D-S, game R-R,D-S
+  PASS  S6B money: md 0, game 0  [md cell: 0]
+  PASS  S6B time: md -1, game -1  [md cell: −1]
+  PASS  S6B privacy: md 0, game 0  [md cell: 0]
+  PASS  S6B trust: md 2, game 2  [md cell: +2]
+  PASS  S6B fair: md 0, game 0  [md cell: 0]
+  PASS  S6B tags: md D-D,AI-C, game D-D,AI-C
+  PASS  S6C money: md 0, game 0  [md cell: 0]
+  PASS  S6C time: md 1, game 1  [md cell: +1]
+  PASS  S6C privacy: md 0, game 0  [md cell: 0]
+  PASS  S6C trust: md -2, game -2  [md cell: −2 (the real grandchild was stranded)]
+  PASS  S6C fair: md -1, game -1  [md cell: −1]
+  PASS  S6C tags: md AI-V,R-A, game AI-V,R-A
+  PASS  station 7 present in game
+  PASS  station 7: md table has 3 choices
+  PASS  S7A money: md -2, game -2  [md cell: −2]
+  PASS  S7A time: md 1, game 1  [md cell: +1]
+  PASS  S7A privacy: md 0, game 0  [md cell: 0]
+  PASS  S7A trust: md -1, game -1  [md cell: −1]
+  PASS  S7A fair: md 0, game 0  [md cell: 0]
+  PASS  S7A tags: md R-A,D-S, game R-A,D-S
+  PASS  S7B money: md 0, game 0  [md cell: 🎴 draw: 50% "the algorithm penalised your postcod]
+  PASS  S7B time: md -2, game -2  [md cell: −2]
+  PASS  S7B privacy: md 0, game 0  [md cell: 0]
+  PASS  S7B trust: md 1, game 1  [md cell: +1]
+  PASS  S7B fair: md 1, game 1  [md cell: +1]
+  PASS  S7B tags: md D-D,O-F, game D-D,O-F
+  PASS  S7C money: md 0, game 0  [md cell: 🎴 draw: 50% approved → +1]
+  PASS  S7C time: md 0, game 0  [md cell: 0]
+  PASS  S7C privacy: md -2, game -2  [md cell: −2]
+  PASS  S7C trust: md -1, game -1  [md cell: −1]
+  PASS  S7C fair: md -1, game -1  [md cell: −1]
+  PASS  S7C tags: md R-R,O-I,AI-E, game R-R,O-I,AI-E
+  PASS  station 8 present in game
+  PASS  station 8: md table has 3 choices
+  PASS  S8A money: md 2, game 2  [md cell: +2]
+  PASS  S8A time: md 2, game 2  [md cell: +2]
+  PASS  S8A privacy: md -1, game -1  [md cell: −1]
+  PASS  S8A trust: md -1, game -1  [md cell: −1]
+  PASS  S8A fair: md -1, game -1  [md cell: −1 (the charity never knows why the gift stopped)]
+  PASS  S8A tags: md AI-E,D-S, game AI-E,D-S
+  PASS  S8B money: md 1, game 1  [md cell: +1]
+  PASS  S8B time: md -1, game -1  [md cell: −1]
+  PASS  S8B privacy: md -1, game -1  [md cell: −1]
+  PASS  S8B trust: md 1, game 1  [md cell: +1]
+  PASS  S8B fair: md 0, game 0  [md cell: 0]
+  PASS  S8B tags: md AI-C,D-D, game AI-C,D-D
+  PASS  S8C money: md 0, game 0  [md cell: 0 (you miss the switching savings)]
+  PASS  S8C time: md -3, game -3  [md cell: −3]
+  PASS  S8C privacy: md 0, game 0  [md cell: 0]
+  PASS  S8C trust: md 1, game 1  [md cell: +1]
+  PASS  S8C fair: md 0, game 0  [md cell: 0]
+  PASS  S8C tags: md AI-V,R-A, game AI-V,R-A
+  PASS  station 9 present in game
+  PASS  station 9: md table has 3 choices
+  PASS  S9A money: md 2, game 2  [md cell: +2]
+  PASS  S9A time: md 0, game 0  [md cell: 0]
+  PASS  S9A privacy: md -2, game -2  [md cell: −2]
+  PASS  S9A trust: md 0, game 0  [md cell: 0]
+  PASS  S9A fair: md -1, game -1  [md cell: −1 (risk-pooling erodes; "thorny" households subsi]
+  PASS  S9A tags: md P-O,AI-E,O-I, game P-O,AI-E,O-I
+  PASS  S9B money: md -1, game -1  [md cell: −1]
+  PASS  S9B time: md 0, game 0  [md cell: 0]
+  PASS  S9B privacy: md 0, game 0  [md cell: +0 (keys kept)]
+  PASS  S9B trust: md 1, game 1  [md cell: +1]
+  PASS  S9B fair: md 1, game 1  [md cell: +1]
+  PASS  S9B tags: md P-G,AI-V, game P-G,AI-V
+  PASS  S9C money: md 1, game 1  [md cell: +1]
+  PASS  S9C time: md -1, game -1  [md cell: −1]
+  PASS  S9C privacy: md -1, game -1  [md cell: −1]
+  PASS  S9C trust: md 0, game 0  [md cell: 0]
+  PASS  S9C fair: md 0, game 0  [md cell: 0]
+  PASS  S9C tags: md AI-C,O-I, game AI-C,O-I
+  PASS  station 10 present in game
+  PASS  station 10: md table has 3 choices
+  PASS  S10A money: md 1, game 1  [md cell: +1, then 🎴 market card: −2 / 0 / +2 in equal thir]
+  PASS  S10A time: md 1, game 1  [md cell: +1]
+  PASS  S10A privacy: md -1, game -1  [md cell: −1]
+  PASS  S10A trust: md 0, game 0  [md cell: 0]
+  PASS  S10A fair: md 0, game 0  [md cell: 0]
+  PASS  S10A tags: md AI-E,R-R, game AI-E,R-R
+  PASS  S10B money: md -1, game -1  [md cell: −1 (adviser fee), 🎴 market card: −1 / 0 / +2 (the]
+  PASS  S10B time: md -1, game -1  [md cell: −1]
+  PASS  S10B privacy: md -1, game -1  [md cell: −1]
+  PASS  S10B trust: md 2, game 2  [md cell: +2]
+  PASS  S10B fair: md 0, game 0  [md cell: 0]
+  PASS  S10B tags: md AI-C,D-D, game AI-C,D-D
+  PASS  S10C money: md -2, game -2  [md cell: −2 (a quiet inflation card is stamped each round: ]
+  PASS  S10C time: md 1, game 1  [md cell: +1]
+  PASS  S10C privacy: md 0, game 0  [md cell: 0]
+  PASS  S10C trust: md 0, game 0  [md cell: 0]
+  PASS  S10C fair: md 0, game 0  [md cell: 0]
+  PASS  S10C tags: md AI-V,R-A, game AI-V,R-A
+2. Chance cards (odds and outcomes as written in the md)
+  PASS  S2A has a chance card ("draw: 1 in 3 chance of a missed payment, −1 extra")
+  PASS  S2A outcome {"money":-1} at 0.333 (deck 1 of 3)
+  PASS  S2A outcome {} at 0.667 (deck 2 of 3)
+  PASS  S2A has exactly 2 outcomes
+  PASS  S3A has a chance card ("50% the vanished paragraph was the important caveat → −3; 50% fine → 0")
+  PASS  S3A outcome {"money":-3} at 0.500 (deck 1 of 2)
+  PASS  S3A outcome {} at 0.500 (deck 1 of 2)
+  PASS  S3A has exactly 2 outcomes
+  PASS  S5A has a chance card ("1 in 4 cards say it was actually fraud → −3; otherwise 0")
+  PASS  S5A outcome {"money":-3} at 0.250 (deck 1 of 4)
+  PASS  S5A outcome {} at 0.750 (deck 3 of 4)
+  PASS  S5A has exactly 2 outcomes
+  PASS  S6A has a chance card ("50% clone → −3; 50% real → +1 Trust")
+  PASS  S6A outcome {"money":-3} at 0.500 (deck 1 of 2)
+  PASS  S6A outcome {"trust":1} at 0.500 (deck 1 of 2)
+  PASS  S6A has exactly 2 outcomes
+  PASS  S7B has a chance card ("50% overturned → +1 Money, +2 Fairness; 50% upheld → 0")
+  PASS  S7B outcome {"money":1,"fair":2} at 0.500 (deck 1 of 2)
+  PASS  S7B outcome {} at 0.500 (deck 1 of 2)
+  PASS  S7B has exactly 2 outcomes
+  PASS  S7C has a chance card ("50% approved → +1")
+  PASS  S7C outcome {"money":1} at 0.500 (deck 1 of 2)
+  PASS  S7C outcome {} at 0.500 (deck 1 of 2)
+  PASS  S7C has exactly 2 outcomes
+  PASS  S10A has a chance card ("market card: −2 / 0 / +2 in equal thirds")
+  PASS  S10A outcome {"money":-2} at 0.333 (deck 1 of 3)
+  PASS  S10A outcome {} at 0.333 (deck 1 of 3)
+  PASS  S10A outcome {"money":2} at 0.333 (deck 1 of 3)
+  PASS  S10A has exactly 3 outcomes
+  PASS  S10B has a chance card ("market card: −1 / 0 / +2")
+  PASS  S10B outcome {"money":-1} at 0.333 (deck 1 of 3)
+  PASS  S10B outcome {} at 0.333 (deck 1 of 3)
+  PASS  S10B outcome {"money":2} at 0.333 (deck 1 of 3)
+  PASS  S10B has exactly 3 outcomes
+  PASS  no extra chance cards beyond the md (S2A S3A S5A S6A S7B S7C S10A S10B)
+3. Every choice costs at least one currency (md §1 design rule)
+  PASS  S1A can cost something
+  PASS  S1B can cost something
+  PASS  S1C can cost something
+  PASS  S2A can cost something
+  PASS  S2B can cost something
+  PASS  S2C can cost something
+  PASS  S3A can cost something
+  PASS  S3B can cost something
+  PASS  S3C can cost something
+  PASS  S4A can cost something
+  PASS  S4B can cost something
+  PASS  S4C can cost something
+  PASS  S5A can cost something
+  PASS  S5B can cost something
+  PASS  S5C can cost something
+  PASS  S6A can cost something
+  PASS  S6B can cost something
+  PASS  S6C can cost something
+  PASS  S7A can cost something
+  PASS  S7B can cost something
+  PASS  S7C can cost something
+  PASS  S8A can cost something
+  PASS  S8B can cost something
+  PASS  S8C can cost something
+  PASS  S9A can cost something
+  PASS  S9B can cost something
+  PASS  S9C can cost something
+  PASS  S10A can cost something
+  PASS  S10B can cost something
+  PASS  S10C can cost something
+4. Lead roles (md 'Lead role' lines)
+  PASS  S1 lead: md "whole family" -> game []
+  PASS  S2 lead: md "teenager" -> game ["teen"]
+  PASS  S3 lead: md "parent" -> game ["parent"]
+  PASS  S4 lead: md "grandparent" -> game ["grandparent"]
+  PASS  S5 lead: md "grandparent" -> game ["grandparent"]
+  PASS  S6 lead: md "grandparent decides" -> game ["grandparent"]
+  PASS  S7 lead: md "parent" -> game ["parent"]
+  PASS  S8 lead: md "whole family" -> game []
+  PASS  S9 lead: md "teenager and parent jointly" -> game ["teen","parent"]
+  PASS  S10 lead: md "grandparent and parent" -> game ["grandparent","parent"]
+5. Station facts named in the md
+  PASS  S1 mentions "47"
+  PASS  S1 mentions "trusted partners"
+  PASS  S1 mentions "No queues! No forms! I know you already!"
+  PASS  S2 mentions "60-second"
+  PASS  S2 mentions "£W80"
+  PASS  S2 mentions "Only 2 left!"
+  PASS  S2 mentions "4 easy payments of £W20"
+  PASS  S2 mentions "late-fee schedule"
+  PASS  S2 mentions "FOMO card"
+  PASS  S3 mentions "Can we get help with university costs for our teenager?"
+  PASS  S3 mentions "heat-fading ink"
+  PASS  S3 mentions "what's your source?"
+  PASS  S3 mentions "one hourglass and saves three gold chips"
+  PASS  S4 mentions "same train ticket"
+  PASS  S4 mentions "£W12"
+  PASS  S4 mentions "£W18"
+  PASS  S4 mentions "£W24"
+  PASS  S4 mentions "It's always tea-time, and it's always a different price!"
+  PASS  S5 mentions "genuine"
+  PASS  S5 mentions "92%"
+  PASS  S5 mentions "tomorrow morning"
+  PASS  S5 mentions "de-banked by friction"
+  PASS  S6 mentions "£W100"
+  PASS  S6 mentions "voice clone"
+  PASS  S6 mentions "Contrariwise!"
+  PASS  S6 mentions "family safe-word"
+  PASS  S6 mentions "calibrated</em> trust"
+  PASS  S7 mentions "No reason is given"
+  PASS  S7 mentions "Sentence first, verdict afterwards!"
+  PASS  S7 mentions "human review"
+  PASS  S7 mentions "Article 22"
+  PASS  S7 mentions "postcode"
+  PASS  S7 mentions "proxy discrimination"
+  PASS  S8 mentions "autopilot"
+  PASS  S8 mentions "charity direct debit"
+  PASS  S8 mentions "no engagement detected"
+  PASS  S8 mentions "on holiday"
+  PASS  S8 mentions "10-minute approval ritual"
+  PASS  S8 mentions "human-in-the-loop"
+  PASS  S9 mentions "30% off"
+  PASS  S9 mentions "Garden Petal"
+  PASS  S9 mentions "thorny"
+  PASS  S9 mentions "7 years"
+  PASS  S9 mentions "actuarial fairness versus solidarity"
+  PASS  S10 mentions "robo-adviser"
+  PASS  S10 mentions "mirror-reversed"
+  PASS  S10 mentions "Projections are not guarantees. Capital at risk."
+  PASS  S10 mentions "inflation card"
+  PASS  S10 mentions "20-year horizons"
+6. Currencies, archetypes and timings
+  PASS  currencies in md order
+  PASS  tokens as in md
+  PASS  S2 sand timer is 60 seconds
+  PASS  S5 helpline hold music is 40 seconds
+  PASS  six household archetypes
+  PASS  archetype White Rabbit
+  PASS  archetype Caterpillar
+  PASS  archetype Queen of Hearts
+  PASS  archetype Cheshire Cat
+  PASS  archetype Gryphon
+  PASS  archetype Alice
+  PASS  White Rabbit = AI-E + D-S
+  PASS  Caterpillar = D-D + AI-C
+  PASS  Queen = AI-V + R-A
+  PASS  Cheshire = O-I + R-R + P-G
+  PASS  Gryphon = O-F
+  PASS  stations 4 to 6 sit mid-journey (md §7)
+
+342 of 342 checks pass

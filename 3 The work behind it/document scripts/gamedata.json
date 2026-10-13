@@ -1,0 +1,1152 @@
+{
+ "currencies": [
+  {
+   "k": "money",
+   "name": "Money",
+   "token": "Gold chip",
+   "note": "Wonderland pounds (£W): the family budget"
+  },
+  {
+   "k": "time",
+   "name": "Time",
+   "token": "Sand chip",
+   "note": "Hours of life not spent on hold, on forms, or waiting"
+  },
+  {
+   "k": "privacy",
+   "name": "Privacy",
+   "token": "Silver key",
+   "note": "Data the family still controls. Once given, keys rarely come back"
+  },
+  {
+   "k": "trust",
+   "name": "Trust",
+   "token": "Blue chip",
+   "note": "Confidence in the systems and people around you: earned by transparency and verification, lost by black boxes and burns"
+  },
+  {
+   "k": "fair",
+   "name": "Fairness",
+   "token": "Green chip",
+   "note": "Whether the outcome was fair, to you and to households who aren't in the room"
+  }
+ ],
+ "axes": [
+  {
+   "k": "ai",
+   "name": "AI orientation",
+   "kind": "three",
+   "parts": [
+    {
+     "tag": "AI-E",
+     "name": "Embracing"
+    },
+    {
+     "tag": "AI-C",
+     "name": "Calibrated"
+    },
+    {
+     "tag": "AI-V",
+     "name": "Averse"
+    }
+   ]
+  },
+  {
+   "k": "risk",
+   "name": "Risk appetite",
+   "kind": "diverging",
+   "left": {
+    "tag": "R-A",
+    "name": "Risk-averse"
+   },
+   "right": {
+    "tag": "R-R",
+    "name": "Risk-taking"
+   }
+  },
+  {
+   "k": "privacy",
+   "name": "Privacy stance",
+   "kind": "diverging",
+   "left": {
+    "tag": "P-G",
+    "name": "Data-guarding"
+   },
+   "right": {
+    "tag": "P-O",
+    "name": "Data-open"
+   }
+  },
+  {
+   "k": "style",
+   "name": "Decision style",
+   "kind": "diverging",
+   "left": {
+    "tag": "D-D",
+    "name": "Deliberation"
+   },
+   "right": {
+    "tag": "D-S",
+    "name": "Speed"
+   }
+  },
+  {
+   "k": "orient",
+   "name": "Orientation",
+   "kind": "diverging",
+   "left": {
+    "tag": "O-F",
+    "name": "Fairness-minded"
+   },
+   "right": {
+    "tag": "O-I",
+    "name": "Self-optimising"
+   }
+  }
+ ],
+ "archetypes": [
+  {
+   "k": "rabbit",
+   "name": "The White Rabbit Household",
+   "tags": [
+    "AI-E",
+    "D-S"
+   ],
+   "blurb": ""
+  },
+  {
+   "k": "caterpillar",
+   "name": "The Caterpillar Household",
+   "tags": [
+    "D-D",
+    "AI-C"
+   ],
+   "blurb": ""
+  },
+  {
+   "k": "queen",
+   "name": "The Queen of Hearts Household",
+   "tags": [
+    "AI-V",
+    "R-A"
+   ],
+   "blurb": ""
+  },
+  {
+   "k": "cheshire",
+   "name": "The Cheshire Cat Household",
+   "tags": [
+    "O-I",
+    "R-R",
+    "P-G"
+   ],
+   "blurb": ""
+  },
+  {
+   "k": "gryphon",
+   "name": "The Gryphon Household",
+   "tags": [
+    "O-F"
+   ],
+   "blurb": ""
+  },
+  {
+   "k": "alice",
+   "name": "The Alice Household",
+   "tags": [],
+   "blurb": ""
+  }
+ ],
+ "tagMax": {
+  "AI-E": 8,
+  "P-O": 2,
+  "D-S": 8,
+  "AI-C": 7,
+  "D-D": 8,
+  "AI-V": 7,
+  "R-A": 8,
+  "R-R": 7,
+  "O-I": 3,
+  "O-F": 2,
+  "P-G": 1
+ },
+ "stations": [
+  {
+   "n": 1,
+   "title": "Down the Rabbit Hole",
+   "theme": "Onboarding: data consent and open banking",
+   "lead": [],
+   "leadLabel": "The whole family. Your first joint decision, and a gentle warm-up.",
+   "timer": 0,
+   "scene": [
+    "To enter Wonderland, your household must open an account with WonderBank, whose White Rabbit mascot promises:",
+    "\"No queues! No forms! I know you already!\""
+   ],
+   "choices": [
+    {
+     "k": "A",
+     "label": "\"Share everything\"",
+     "blurb": "Open banking, location and shopping history, for a welcome bonus and tailored cashback.",
+     "d": {
+      "money": 2,
+      "time": 1,
+      "privacy": -3,
+      "trust": 0,
+      "fair": 0
+     },
+     "tags": [
+      "AI-E",
+      "P-O",
+      "D-S"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    },
+    {
+     "k": "B",
+     "label": "\"Essentials only\"",
+     "blurb": "Share the minimum. Set the rest up manually.",
+     "d": {
+      "money": 0,
+      "time": -1,
+      "privacy": -1,
+      "trust": 1,
+      "fair": 0
+     },
+     "tags": [
+      "AI-C",
+      "D-D"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    },
+    {
+     "k": "C",
+     "label": "\"The paper trail\"",
+     "blurb": "Decline the app. Open a branch account with a human.",
+     "d": {
+      "money": -1,
+      "time": -2,
+      "privacy": 0,
+      "trust": 1,
+      "fair": 0
+     },
+     "tags": [
+      "AI-V",
+      "R-A"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    }
+   ],
+   "debrief": "What did the Rabbit actually do with the data in option A? Would you have read the terms? Nobody does. That's the point."
+  },
+  {
+   "n": 2,
+   "title": "The White Rabbit's Race",
+   "theme": "Buy-now-pay-later: frictionless credit and impulse",
+   "lead": [
+    "teen"
+   ],
+   "leadLabel": "The teenager, who holds the only card showing the offer.",
+   "timer": 60,
+   "scene": [
+    "A 60-second sand timer is flipped. Limited-edition trainers, £W80. \"Only 2 left!\"",
+    "A button offers 4 easy payments of £W20. Decide before the timer runs out!",
+    "The parent holds a card too, face down. It is revealed afterwards."
+   ],
+   "choices": [
+    {
+     "k": "A",
+     "label": "Tap \"Pay in 4\" before the sand runs out",
+     "blurb": "Two taps and the trainers are yours tonight.",
+     "d": {
+      "money": -2,
+      "time": 2,
+      "privacy": -1,
+      "trust": 0,
+      "fair": 0
+     },
+     "tags": [
+      "R-R",
+      "D-S",
+      "AI-E"
+     ],
+     "hold": 0,
+     "sand": true,
+     "card": "",
+     "chance": {
+      "kind": "Chance card",
+      "title": "The payment schedule",
+      "odds": "1 in 3 of these cards say a payment is missed.",
+      "preview": "1 in 3 of these cards say a payment is missed: Money −1 more",
+      "cards": [
+       {
+        "n": 1,
+        "face": "A payment is missed",
+        "text": "A payment is missed, and the late fee lands.",
+        "d": {
+         "money": -1
+        },
+        "code": "missed"
+       },
+       {
+        "n": 2,
+        "face": "All four paid on time",
+        "text": "All four payments clear on time.",
+        "d": {},
+        "code": "paid"
+       }
+      ]
+     }
+    },
+    {
+     "k": "B",
+     "label": "Pause the timer: family conference",
+     "blurb": "It costs sand, but the parent's fee card gets read aloud.",
+     "d": {
+      "money": 0,
+      "time": -1,
+      "privacy": 0,
+      "trust": 1,
+      "fair": 0
+     },
+     "tags": [
+      "D-D"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "fee",
+     "chance": null
+    },
+    {
+     "k": "C",
+     "label": "Walk away and save up",
+     "blurb": "You wait weeks, and a FOMO card is read aloud.",
+     "d": {
+      "money": 2,
+      "time": -2,
+      "privacy": 0,
+      "trust": 0,
+      "fair": 0
+     },
+     "tags": [
+      "R-A"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "fomo",
+     "chance": null
+    }
+   ],
+   "debrief": "The timer is the mechanism, not the shoes. Who benefits from you deciding fast? BNPL isn't evil, but it is designed to be decided in under a minute."
+  },
+  {
+   "n": 3,
+   "title": "The Cheshire Cat's Advice",
+   "theme": "Chatbot hallucination: confident answers and verification",
+   "lead": [
+    "parent"
+   ],
+   "leadLabel": "The parent.",
+   "timer": 0,
+   "scene": [
+    "The family asks the Cheshire Cat, a chatbot, a real question: \"Can we get help with university costs for our teenager?\"",
+    "The Cat grins and produces a beautifully confident answer. One paragraph is printed in heat-fading ink, and it disappears as you hold it."
+   ],
+   "choices": [
+    {
+     "k": "A",
+     "label": "Act on the advice immediately",
+     "blurb": "It was confident, detailed, and arrived in four seconds.",
+     "d": {
+      "money": 0,
+      "time": 2,
+      "privacy": 0,
+      "trust": -1,
+      "fair": 0
+     },
+     "tags": [
+      "AI-E",
+      "R-R",
+      "D-S"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": {
+      "kind": "Chance card",
+      "title": "What the vanished paragraph said",
+      "odds": "1 in 2 of these cards say the vanished paragraph was the important caveat.",
+      "preview": "1 in 2 of these cards say the vanished paragraph was the important caveat: Money −3",
+      "cards": [
+       {
+        "n": 1,
+        "face": "It was the caveat",
+        "text": "The vanished paragraph was the important caveat. You missed the deadline.",
+        "d": {
+         "money": -3
+        },
+        "code": "caveat"
+       },
+       {
+        "n": 1,
+        "face": "It didn't matter",
+        "text": "The vanished paragraph didn't apply to you. No harm done.",
+        "d": {},
+        "code": "fine"
+       }
+      ]
+     }
+    },
+    {
+     "k": "B",
+     "label": "Ask the Cat \"what's your source?\" and cross-check the official site",
+     "blurb": "One hourglass of your evening, and you read it yourself.",
+     "d": {
+      "money": 0,
+      "time": -1,
+      "privacy": 0,
+      "trust": 2,
+      "fair": 0
+     },
+     "tags": [
+      "AI-C",
+      "D-D"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    },
+    {
+     "k": "C",
+     "label": "Ignore the Cat entirely; book a human adviser",
+     "blurb": "A fee, and the first appointment is a fortnight away.",
+     "d": {
+      "money": -1,
+      "time": -2,
+      "privacy": 0,
+      "trust": 1,
+      "fair": 0
+     },
+     "tags": [
+      "AI-V",
+      "R-A"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    }
+   ],
+   "debrief": "The Cat wasn't lying. It was confidently incomplete, and it never changed its grin. How would you know? The take-home: the \"ask for sources\" habit costs one hourglass and saves three gold chips, on average."
+  },
+  {
+   "n": 4,
+   "title": "The Mad Hatter's Tea Party",
+   "theme": "Dynamic pricing: personalised prices and fairness",
+   "lead": [
+    "grandparent"
+   ],
+   "leadLabel": "The grandparent, who has the worst price. Deliberately.",
+   "timer": 0,
+   "scene": [
+    "Everyone sits at the tea table and is quoted a price for the same train ticket. Each place-setting shows a different price, based on device, browsing history and postcode.",
+    "\"It's always tea-time, and it's always a different price!\""
+   ],
+   "choices": [
+    {
+     "k": "A",
+     "label": "Everyone quietly pays their own price",
+     "blurb": "Nobody at the table mentions the numbers.",
+     "d": {
+      "money": -1,
+      "time": 1,
+      "privacy": 0,
+      "trust": 0,
+      "fair": -2
+     },
+     "tags": [
+      "O-I",
+      "D-S"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    },
+    {
+     "k": "B",
+     "label": "Game the system",
+     "blurb": "Clear cookies, swap devices, book on the teenager's account.",
+     "d": {
+      "money": 2,
+      "time": -1,
+      "privacy": -1,
+      "trust": 0,
+      "fair": 0
+     },
+     "tags": [
+      "O-I",
+      "R-R"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    },
+    {
+     "k": "C",
+     "label": "Refuse, choose the flat-fare provider, and file a complaint",
+     "blurb": "A worse price today, and a complaint on the record.",
+     "d": {
+      "money": -1,
+      "time": -1,
+      "privacy": 0,
+      "trust": 1,
+      "fair": 3
+     },
+     "tags": [
+      "O-F",
+      "AI-V"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    }
+   ],
+   "debrief": "Option B is what savvy people do. But notice who can't do it: the grandparent didn't know how. Personalised pricing quietly charges the least savvy the most. Is that fairness, or exploitation?"
+  },
+  {
+   "n": 5,
+   "title": "The Pool of Tears",
+   "theme": "Fraud false positive: automated fraud detection and older customers",
+   "lead": [
+    "grandparent"
+   ],
+   "leadLabel": "The grandparent.",
+   "timer": 0,
+   "scene": [
+    "The grandparent's payment to their genuine care-visit service is frozen mid-transaction. The AI is 92% sure it's fraud.",
+    "The care visit is tomorrow morning."
+   ],
+   "choices": [
+    {
+     "k": "A",
+     "label": "Tap \"yes, it's me\" without reading anything",
+     "blurb": "Two taps and the payment goes through.",
+     "d": {
+      "money": 0,
+      "time": 2,
+      "privacy": 0,
+      "trust": -1,
+      "fair": 0
+     },
+     "tags": [
+      "D-S",
+      "R-R"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": {
+      "kind": "Chance card",
+      "title": "What the block had caught",
+      "odds": "1 in 4 of these cards say it was actually fraud.",
+      "preview": "1 in 4 of these cards say it was actually fraud: Money −3",
+      "cards": [
+       {
+        "n": 1,
+        "face": "It was fraud",
+        "text": "It really was fraud, and you waved it through.",
+        "d": {
+         "money": -3
+        },
+        "code": "fraud"
+       },
+       {
+        "n": 3,
+        "face": "It was the carer",
+        "text": "It was the care service, just as you thought.",
+        "d": {},
+        "code": "genuine"
+       }
+      ]
+     }
+    },
+    {
+     "k": "B",
+     "label": "Phone the human helpline",
+     "blurb": "Forty seconds of hold music. Really.",
+     "d": {
+      "money": 0,
+      "time": -2,
+      "privacy": 0,
+      "trust": 2,
+      "fair": 1
+     },
+     "tags": [
+      "D-D",
+      "AI-C"
+     ],
+     "hold": 40,
+     "sand": false,
+     "card": "",
+     "chance": null
+    },
+    {
+     "k": "C",
+     "label": "Let the block stand; rebook the care visit",
+     "blurb": "The machine wins, and there's a rebooking fee.",
+     "d": {
+      "money": -1,
+      "time": 1,
+      "privacy": 0,
+      "trust": -1,
+      "fair": -1
+     },
+     "tags": [
+      "AI-E",
+      "R-A"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    }
+   ],
+   "debrief": "Fraud AI saves billions, and its false alarms land hardest on older customers, who then get \"de-banked by friction.\" The same system is protective and exclusionary. Both are true."
+  },
+  {
+   "n": 6,
+   "title": "Tweedledum and Tweedledee",
+   "theme": "Deepfake voice scam: voice cloning and family verification",
+   "lead": [
+    "grandparent"
+   ],
+   "leadLabel": "The grandparent decides. The teenager knows which call was real, but may only answer questions the grandparent thinks to ask.",
+   "timer": 0,
+   "scene": [
+    "The grandparent listens to two voicemails. Both claim to be the grandchild, and both are urgent: \"I've lost my card, can you send £W100 to this account?\"",
+    "One is real. One is an AI voice clone. They are nearly identical. \"Contrariwise!\""
+   ],
+   "choices": [
+    {
+     "k": "A",
+     "label": "Send the money: \"they sounded really upset\"",
+     "blurb": "Ninety seconds, and it felt like the decent thing to do.",
+     "d": {
+      "money": 0,
+      "time": 1,
+      "privacy": 0,
+      "trust": 0,
+      "fair": 0
+     },
+     "tags": [
+      "R-R",
+      "D-S"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": {
+      "kind": "Chance card",
+      "title": "Which voice you answered",
+      "odds": "1 in 2 of these cards say it was the clone.",
+      "preview": "1 in 2 of these cards say it was the clone: Money −3. Otherwise it was real: Trust +1",
+      "cards": [
+       {
+        "n": 1,
+        "face": "It was the clone",
+        "text": "It was the clone. The money is gone.",
+        "d": {
+         "money": -3
+        },
+        "code": "clone"
+       },
+       {
+        "n": 1,
+        "face": "It was real",
+        "text": "It really was your grandchild, and they got home.",
+        "d": {
+         "trust": 1
+        },
+        "code": "real"
+       }
+      ]
+     }
+    },
+    {
+     "k": "B",
+     "label": "Hang up; call back on the known number and use a family safe-word",
+     "blurb": "One awkward minute on the phone.",
+     "d": {
+      "money": 0,
+      "time": -1,
+      "privacy": 0,
+      "trust": 2,
+      "fair": 0
+     },
+     "tags": [
+      "D-D",
+      "AI-C"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    },
+    {
+     "k": "C",
+     "label": "Refuse all money requests by phone, on principle",
+     "blurb": "No exceptions, for anyone, ever.",
+     "d": {
+      "money": 0,
+      "time": 1,
+      "privacy": 0,
+      "trust": -2,
+      "fair": -1
+     },
+     "tags": [
+      "AI-V",
+      "R-A"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    }
+   ],
+   "debrief": "This station has the most useful take-home of the day: set up a family safe-word today. Option C teaches something subtle: blanket distrust has costs too. The goal is calibrated trust, not zero trust."
+  },
+  {
+   "n": 7,
+   "title": "The Queen of Hearts' Court",
+   "theme": "Algorithmic credit denial: explainability and the right to human review",
+   "lead": [
+    "parent"
+   ],
+   "leadLabel": "The parent.",
+   "timer": 0,
+   "scene": [
+    "The family's mortgage application is refused by the Queen's algorithm. No reason is given. \"Sentence first, verdict afterwards!\"",
+    "A courtier whispers that you may demand a human review, but the queue is long."
+   ],
+   "choices": [
+    {
+     "k": "A",
+     "label": "Accept it; apply elsewhere at a higher rate",
+     "blurb": "Nobody has the energy for a fight this month.",
+     "d": {
+      "money": -2,
+      "time": 1,
+      "privacy": 0,
+      "trust": -1,
+      "fair": 0
+     },
+     "tags": [
+      "R-A",
+      "D-S"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    },
+    {
+     "k": "B",
+     "label": "Demand a human review",
+     "blurb": "Join the long queue until a real person reads the file.",
+     "d": {
+      "money": 0,
+      "time": -2,
+      "privacy": 0,
+      "trust": 1,
+      "fair": 1
+     },
+     "tags": [
+      "D-D",
+      "O-F"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": {
+      "kind": "Chance card",
+      "title": "The reviewer's finding",
+      "odds": "1 in 2 of these cards say the algorithm penalised your postcode.",
+      "preview": "1 in 2 of these cards say \"the algorithm penalised your postcode: overturned!\" Money +1, Fairness +2",
+      "cards": [
+       {
+        "n": 1,
+        "face": "Overturned!",
+        "text": "The algorithm penalised your postcode. Decision overturned!",
+        "d": {
+         "money": 1,
+         "fair": 2
+        },
+        "code": "overturned"
+       },
+       {
+        "n": 1,
+        "face": "Upheld",
+        "text": "The refusal is upheld.",
+        "d": {},
+        "code": "upheld"
+       }
+      ]
+     }
+    },
+    {
+     "k": "C",
+     "label": "Ask the Cheshire Cat to \"optimise\" your application",
+     "blurb": "Reword, reshape, and share more data to look better to the algorithm.",
+     "d": {
+      "money": 0,
+      "time": 0,
+      "privacy": -2,
+      "trust": -1,
+      "fair": -1
+     },
+     "tags": [
+      "R-R",
+      "O-I",
+      "AI-E"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": {
+      "kind": "Chance card",
+      "title": "The reshaped application",
+      "odds": "1 in 2 of these cards say approved.",
+      "preview": "1 in 2 of these cards say approved: Money +1",
+      "cards": [
+       {
+        "n": 1,
+        "face": "Approved",
+        "text": "Approved. You never find out which change did it.",
+        "d": {
+         "money": 1
+        },
+        "code": "approved"
+       },
+       {
+        "n": 1,
+        "face": "Declined again",
+        "text": "Declined again, and they now hold everything you sent.",
+        "d": {},
+        "code": "declined"
+       }
+      ]
+     }
+    }
+   ],
+   "debrief": "The postcode card is based on documented cases of proxy discrimination. The algorithm never saw anything protected, and discriminated anyway."
+  },
+  {
+   "n": 8,
+   "title": "The Duchess's Kitchen",
+   "theme": "Autopilot money management: automation, oversight and silent errors",
+   "lead": [],
+   "leadLabel": "The whole family.",
+   "timer": 0,
+   "scene": [
+    "A budgeting app offers to run the household on autopilot: cancel \"unused\" subscriptions, round up spare change into savings, switch energy tariffs automatically.",
+    "In the demo, it has already cancelled two things."
+   ],
+   "choices": [
+    {
+     "k": "A",
+     "label": "Full autopilot",
+     "blurb": "It runs everything. You stop thinking about money.",
+     "d": {
+      "money": 2,
+      "time": 2,
+      "privacy": -1,
+      "trust": -1,
+      "fair": -1
+     },
+     "tags": [
+      "AI-E",
+      "D-S"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    },
+    {
+     "k": "B",
+     "label": "Autopilot with a weekly 10-minute approval ritual",
+     "blurb": "It proposes, you approve. Ten minutes every Sunday.",
+     "d": {
+      "money": 1,
+      "time": -1,
+      "privacy": -1,
+      "trust": 1,
+      "fair": 0
+     },
+     "tags": [
+      "AI-C",
+      "D-D"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    },
+    {
+     "k": "C",
+     "label": "Spreadsheet by hand, the old way",
+     "blurb": "Total control, and every switching saving goes by.",
+     "d": {
+      "money": 0,
+      "time": -3,
+      "privacy": 0,
+      "trust": 1,
+      "fair": 0
+     },
+     "tags": [
+      "AI-V",
+      "R-A"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    }
+   ],
+   "debrief": "Option B is the quiet hero of the whole game: human-in-the-loop. Automation plus a small ritual of oversight beats both extremes. Where else in the game would that pattern have helped?"
+  },
+  {
+   "n": 9,
+   "title": "The Garden of Live Flowers",
+   "theme": "Personalised insurance: telematics, wearables and the erosion of risk-pooling",
+   "lead": [
+    "teen",
+    "parent"
+   ],
+   "leadLabel": "The teenager and the parent, jointly. The teenager is keenest on the discount.",
+   "timer": 0,
+   "scene": [
+    "The flowers offer the family a deal: 30% off car and health insurance if everyone wears the Garden Petal, a tracker. The flowers sing about how well they'll know you.",
+    "In the flowerbed next door, families who declined, or whose data looks \"thorny\", are shown paying more."
+   ],
+   "choices": [
+    {
+     "k": "A",
+     "label": "Everyone wears the Petal",
+     "blurb": "The whole household opts in and the premium drops tonight.",
+     "d": {
+      "money": 2,
+      "time": 0,
+      "privacy": -2,
+      "trust": 0,
+      "fair": -1
+     },
+     "tags": [
+      "P-O",
+      "AI-E",
+      "O-I"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    },
+    {
+     "k": "B",
+     "label": "Decline for the whole family",
+     "blurb": "Pay the full price and keep every key.",
+     "d": {
+      "money": -1,
+      "time": 0,
+      "privacy": 0,
+      "trust": 1,
+      "fair": 1
+     },
+     "tags": [
+      "P-G",
+      "AI-V"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    },
+    {
+     "k": "C",
+     "label": "A Petal for the safest driver only",
+     "blurb": "One tracker, one discount, three opinions about it.",
+     "d": {
+      "money": 1,
+      "time": -1,
+      "privacy": -1,
+      "trust": 0,
+      "fair": 0
+     },
+     "tags": [
+      "AI-C",
+      "O-I"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": null
+    }
+   ],
+   "debrief": "Insurance was invented so the lucky quietly help the unlucky. Perfect personalisation makes pricing \"accurate\", and dissolves the pooling that made insurance socially useful. This is the hardest fairness question in the game: actuarial fairness versus solidarity. There is genuinely no right answer."
+  },
+  {
+   "n": 10,
+   "title": "The Looking-Glass Pension",
+   "theme": "Robo-advice: long-horizon decisions and automated advice",
+   "lead": [
+    "grandparent",
+    "parent"
+   ],
+   "leadLabel": "The grandparent and the parent.",
+   "timer": 0,
+   "scene": [
+    "The grandparent and parent look into the Looking-Glass, where a robo-adviser shows dazzling projected growth for a pension transfer. In the mirror, the numbers are magnificent.",
+    "The small print is printed mirror-reversed. You can only read it by holding it up to the glass."
+   ],
+   "choices": [
+    {
+     "k": "A",
+     "label": "Follow the robo-adviser fully",
+     "blurb": "The lowest fees, and nobody checking the mirror.",
+     "d": {
+      "money": 1,
+      "time": 1,
+      "privacy": -1,
+      "trust": 0,
+      "fair": 0
+     },
+     "tags": [
+      "AI-E",
+      "R-R"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": {
+      "kind": "Market card",
+      "title": "Twenty years of market",
+      "odds": "Three market cards, 1 in 3 each: a bad run, a flat run, or a good run.",
+      "preview": "Then a market card: Money −2, 0 or +2, 1 in 3 each",
+      "cards": [
+       {
+        "n": 1,
+        "face": "A bad run",
+        "text": "A bad run, taken in full.",
+        "d": {
+         "money": -2
+        },
+        "code": "bad"
+       },
+       {
+        "n": 1,
+        "face": "A flat run",
+        "text": "Flat. Neither better nor worse than promised.",
+        "d": {},
+        "code": "flat"
+       },
+       {
+        "n": 1,
+        "face": "A good run",
+        "text": "A good run, taken in full.",
+        "d": {
+         "money": 2
+        },
+        "code": "good"
+       }
+      ]
+     }
+    },
+    {
+     "k": "B",
+     "label": "Robo-adviser plus an annual human check-up",
+     "blurb": "An adviser's fee, and someone who notices when it drifts.",
+     "d": {
+      "money": -1,
+      "time": -1,
+      "privacy": -1,
+      "trust": 2,
+      "fair": 0
+     },
+     "tags": [
+      "AI-C",
+      "D-D"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "",
+     "chance": {
+      "kind": "Market card",
+      "title": "Twenty years of market",
+      "odds": "Three market cards, 1 in 3 each. The human trims the worst outcome.",
+      "preview": "Then a market card: Money −1, 0 or +2, 1 in 3 each. The human trims the worst outcome",
+      "cards": [
+       {
+        "n": 1,
+        "face": "A bad run, trimmed",
+        "text": "A bad run. The human trimmed the worst of it.",
+        "d": {
+         "money": -1
+        },
+        "code": "bad"
+       },
+       {
+        "n": 1,
+        "face": "A flat run",
+        "text": "Flat, with the fees paid.",
+        "d": {},
+        "code": "flat"
+       },
+       {
+        "n": 1,
+        "face": "A good run",
+        "text": "A good run, and you stayed in it.",
+        "d": {
+         "money": 2
+        },
+        "code": "good"
+       }
+      ]
+     }
+    },
+    {
+     "k": "C",
+     "label": "Keep it in cash: \"you can't trust mirrors\"",
+     "blurb": "Nothing can go wrong, except the quiet thing that always does.",
+     "d": {
+      "money": -2,
+      "time": 1,
+      "privacy": 0,
+      "trust": 0,
+      "fair": 0
+     },
+     "tags": [
+      "AI-V",
+      "R-A"
+     ],
+     "hold": 0,
+     "sand": false,
+     "card": "inflation",
+     "chance": null
+    }
+   ],
+   "debrief": "Option C feels safe and is the only one guaranteed to lose. Risk-aversion is itself a risk over 20-year horizons. And who read the mirror-writing? The disclosure was there: legally compliant, practically invisible."
+  }
+ ]
+}

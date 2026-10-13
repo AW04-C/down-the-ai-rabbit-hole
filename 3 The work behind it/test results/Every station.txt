@@ -1,0 +1,399 @@
+PASS S1A: wallet {"money":12,"time":11,"privacy":7,"trust":10,"fair":10} = expected {"money":12,"time":11,"privacy":7,"trust":10,"fair":10}
+PASS S1A: carpet bag shows the new totals
+PASS S1A: ledger has 3 rows (£Money+2 | Time+1 | Privacy−3)
+PASS S1A: read-aloud card absent
+PASS S1A: reveal text "What the Rabbit did with the data in option A: it "
+PASS S1A: no template leaks in the screen text
+PASS S1A: Next button ready
+PASS S1B: wallet {"money":10,"time":9,"privacy":9,"trust":11,"fair":10} = expected {"money":10,"time":9,"privacy":9,"trust":11,"fair":10}
+PASS S1B: carpet bag shows the new totals
+PASS S1B: ledger has 3 rows (Time−1 | Privacy−1 | Trust+1)
+PASS S1B: read-aloud card absent
+PASS S1B: reveal text "What the Rabbit did with the data in option A: it "
+PASS S1B: no template leaks in the screen text
+PASS S1B: Next button ready
+PASS S1C: wallet {"money":9,"time":8,"privacy":10,"trust":11,"fair":10} = expected {"money":9,"time":8,"privacy":10,"trust":11,"fair":10}
+PASS S1C: carpet bag shows the new totals
+PASS S1C: ledger has 3 rows (£Money−1 | Time−2 | Trust+1)
+PASS S1C: read-aloud card absent
+PASS S1C: reveal text "What the Rabbit did with the data in option A: it "
+PASS S1C: no template leaks in the screen text
+PASS S1C: Next button ready
+PASS S2A/missed: deck laid out
+PASS S2A/missed: Next appears after the draw
+PASS S2A/missed: wallet {"money":7,"time":12,"privacy":9,"trust":10,"fair":10} = expected {"money":7,"time":12,"privacy":9,"trust":10,"fair":10}
+PASS S2A/missed: carpet bag shows the new totals
+PASS S2A/missed: ledger has 3 rows (£Money−3 | Time+2 | Privacy−1)
+PASS S2A/missed: read-aloud card absent
+PASS S2A/missed: drawn card recapped
+PASS S2A/missed: reveal text "The late-fee schedule: £W6 for each missed payment"
+PASS S2A/missed: no template leaks in the screen text
+PASS S2A/missed: Next button ready
+PASS S2A/paid: deck laid out
+PASS S2A/paid: Next appears after the draw
+PASS S2A/paid: wallet {"money":8,"time":12,"privacy":9,"trust":10,"fair":10} = expected {"money":8,"time":12,"privacy":9,"trust":10,"fair":10}
+PASS S2A/paid: carpet bag shows the new totals
+PASS S2A/paid: ledger has 3 rows (£Money−2 | Time+2 | Privacy−1)
+PASS S2A/paid: read-aloud card absent
+PASS S2A/paid: drawn card recapped
+PASS S2A/paid: reveal text "The late-fee schedule: £W6 for each missed payment"
+PASS S2A/paid: no template leaks in the screen text
+PASS S2A/paid: Next button ready
+PASS S2B: wallet {"money":10,"time":9,"privacy":10,"trust":11,"fair":10} = expected {"money":10,"time":9,"privacy":10,"trust":11,"fair":10}
+PASS S2B: carpet bag shows the new totals
+PASS S2B: ledger has 2 rows (Time−1 | Trust+1)
+PASS S2B: read-aloud card The parent's card, read aloud
+PASS S2B: reveal text "The late-fee schedule: £W6 for each missed payment"
+PASS S2B: no template leaks in the screen text
+PASS S2B: Next button ready
+PASS S2C: wallet {"money":12,"time":8,"privacy":10,"trust":10,"fair":10} = expected {"money":12,"time":8,"privacy":10,"trust":10,"fair":10}
+PASS S2C: carpet bag shows the new totals
+PASS S2C: ledger has 2 rows (£Money+2 | Time−2you wait weeks)
+PASS S2C: note shown for time
+PASS S2C: read-aloud card FOMO card
+PASS S2C: reveal text "The late-fee schedule: £W6 for each missed payment"
+PASS S2C: no template leaks in the screen text
+PASS S2C: Next button ready
+PASS S3A/caveat: deck laid out
+PASS S3A/caveat: Next appears after the draw
+PASS S3A/caveat: wallet {"money":7,"time":12,"privacy":10,"trust":9,"fair":10} = expected {"money":7,"time":12,"privacy":10,"trust":9,"fair":10}
+PASS S3A/caveat: carpet bag shows the new totals
+PASS S3A/caveat: ledger has 3 rows (£Money−3 | Time+2 | Trust−1)
+PASS S3A/caveat: read-aloud card absent
+PASS S3A/caveat: drawn card recapped
+PASS S3A/caveat: no template leaks in the screen text
+PASS S3A/caveat: Next button ready
+PASS S3A/fine: deck laid out
+PASS S3A/fine: Next appears after the draw
+PASS S3A/fine: wallet {"money":10,"time":12,"privacy":10,"trust":9,"fair":10} = expected {"money":10,"time":12,"privacy":10,"trust":9,"fair":10}
+PASS S3A/fine: carpet bag shows the new totals
+PASS S3A/fine: ledger has 2 rows (Time+2 | Trust−1)
+PASS S3A/fine: read-aloud card absent
+PASS S3A/fine: drawn card recapped
+PASS S3A/fine: no template leaks in the screen text
+PASS S3A/fine: Next button ready
+PASS S3B: wallet {"money":10,"time":9,"privacy":10,"trust":12,"fair":10} = expected {"money":10,"time":9,"privacy":10,"trust":12,"fair":10}
+PASS S3B: carpet bag shows the new totals
+PASS S3B: ledger has 2 rows (Time−1 | Trust+2)
+PASS S3B: read-aloud card absent
+PASS S3B: no template leaks in the screen text
+PASS S3B: Next button ready
+PASS S3C: wallet {"money":9,"time":8,"privacy":10,"trust":11,"fair":10} = expected {"money":9,"time":8,"privacy":10,"trust":11,"fair":10}
+PASS S3C: carpet bag shows the new totals
+PASS S3C: ledger has 3 rows (£Money−1the adviser's fee | Time−2 | Trust+1)
+PASS S3C: note shown for money
+PASS S3C: read-aloud card absent
+PASS S3C: no template leaks in the screen text
+PASS S3C: Next button ready
+PASS S4A: wallet {"money":9,"time":11,"privacy":10,"trust":10,"fair":8} = expected {"money":9,"time":11,"privacy":10,"trust":10,"fair":8}
+PASS S4A: carpet bag shows the new totals
+PASS S4A: ledger has 3 rows (£Money−1 | Time+1 | Fairness−2)
+PASS S4A: read-aloud card absent
+PASS S4A: no template leaks in the screen text
+PASS S4A: Next button ready
+PASS S4B: wallet {"money":12,"time":9,"privacy":9,"trust":10,"fair":10} = expected {"money":12,"time":9,"privacy":9,"trust":10,"fair":10}
+PASS S4B: carpet bag shows the new totals
+PASS S4B: ledger has 4 rows (£Money+2 | Time−1 | Privacy−1 | Fairness0you escaped; the system remains)
+PASS S4B: note shown for fair
+PASS S4B: read-aloud card absent
+PASS S4B: no template leaks in the screen text
+PASS S4B: Next button ready
+PASS S4C: wallet {"money":9,"time":9,"privacy":10,"trust":11,"fair":13} = expected {"money":9,"time":9,"privacy":10,"trust":11,"fair":13}
+PASS S4C: carpet bag shows the new totals
+PASS S4C: ledger has 4 rows (£Money−1 | Time−1 | Trust+1 | Fairness+3)
+PASS S4C: read-aloud card absent
+PASS S4C: no template leaks in the screen text
+PASS S4C: Next button ready
+PASS S5A/fraud: deck laid out
+PASS S5A/fraud: Next appears after the draw
+PASS S5A/fraud: wallet {"money":7,"time":12,"privacy":10,"trust":9,"fair":10} = expected {"money":7,"time":12,"privacy":10,"trust":9,"fair":10}
+PASS S5A/fraud: carpet bag shows the new totals
+PASS S5A/fraud: ledger has 3 rows (£Money−3 | Time+2 | Trust−1)
+PASS S5A/fraud: read-aloud card absent
+PASS S5A/fraud: drawn card recapped
+PASS S5A/fraud: no template leaks in the screen text
+PASS S5A/fraud: Next button ready
+PASS S5A/genuine: deck laid out
+PASS S5A/genuine: Next appears after the draw
+PASS S5A/genuine: wallet {"money":10,"time":12,"privacy":10,"trust":9,"fair":10} = expected {"money":10,"time":12,"privacy":10,"trust":9,"fair":10}
+PASS S5A/genuine: carpet bag shows the new totals
+PASS S5A/genuine: ledger has 2 rows (Time+2 | Trust−1)
+PASS S5A/genuine: read-aloud card absent
+PASS S5A/genuine: drawn card recapped
+PASS S5A/genuine: no template leaks in the screen text
+PASS S5A/genuine: Next button ready
+PASS S5B: hold screen shown
+PASS S5B: wallet {"money":10,"time":8,"privacy":10,"trust":12,"fair":11} = expected {"money":10,"time":8,"privacy":10,"trust":12,"fair":11}
+PASS S5B: carpet bag shows the new totals
+PASS S5B: ledger has 3 rows (Time−2 | Trust+2 | Fairness+1)
+PASS S5B: read-aloud card absent
+PASS S5B: no template leaks in the screen text
+PASS S5B: Next button ready
+PASS S5C: wallet {"money":9,"time":11,"privacy":10,"trust":9,"fair":9} = expected {"money":9,"time":11,"privacy":10,"trust":9,"fair":9}
+PASS S5C: carpet bag shows the new totals
+PASS S5C: ledger has 4 rows (£Money−1rebooking fee | Time+1 | Trust−1 | Fairness−1the grandparent's autonomy overridden)
+PASS S5C: note shown for money
+PASS S5C: note shown for fair
+PASS S5C: read-aloud card absent
+PASS S5C: no template leaks in the screen text
+PASS S5C: Next button ready
+PASS S6A/clone: deck laid out
+PASS S6A/clone: Next appears after the draw
+PASS S6A/clone: wallet {"money":7,"time":11,"privacy":10,"trust":10,"fair":10} = expected {"money":7,"time":11,"privacy":10,"trust":10,"fair":10}
+PASS S6A/clone: carpet bag shows the new totals
+PASS S6A/clone: ledger has 2 rows (£Money−3 | Time+1)
+PASS S6A/clone: read-aloud card absent
+PASS S6A/clone: drawn card recapped
+PASS S6A/clone: reveal text "The real call was the first voicemail. Could you h"
+PASS S6A/clone: no template leaks in the screen text
+PASS S6A/clone: Next button ready
+PASS S6A/real: deck laid out
+PASS S6A/real: Next appears after the draw
+PASS S6A/real: wallet {"money":10,"time":11,"privacy":10,"trust":11,"fair":10} = expected {"money":10,"time":11,"privacy":10,"trust":11,"fair":10}
+PASS S6A/real: carpet bag shows the new totals
+PASS S6A/real: ledger has 2 rows (Time+1 | Trust+1)
+PASS S6A/real: read-aloud card absent
+PASS S6A/real: drawn card recapped
+PASS S6A/real: reveal text "The real call was the first voicemail. Could you h"
+PASS S6A/real: no template leaks in the screen text
+PASS S6A/real: Next button ready
+PASS S6B: wallet {"money":10,"time":9,"privacy":10,"trust":12,"fair":10} = expected {"money":10,"time":9,"privacy":10,"trust":12,"fair":10}
+PASS S6B: carpet bag shows the new totals
+PASS S6B: ledger has 2 rows (Time−1 | Trust+2)
+PASS S6B: read-aloud card absent
+PASS S6B: reveal text "The real call was the second voicemail. Could you "
+PASS S6B: no template leaks in the screen text
+PASS S6B: Next button ready
+PASS S6C: wallet {"money":10,"time":11,"privacy":10,"trust":8,"fair":9} = expected {"money":10,"time":11,"privacy":10,"trust":8,"fair":9}
+PASS S6C: carpet bag shows the new totals
+PASS S6C: ledger has 3 rows (Time+1 | Trust−2the real grandchild was stranded | Fairness−1)
+PASS S6C: note shown for trust
+PASS S6C: read-aloud card absent
+PASS S6C: reveal text "The real call was the first voicemail. Could you h"
+PASS S6C: no template leaks in the screen text
+PASS S6C: Next button ready
+PASS S7A: wallet {"money":8,"time":11,"privacy":10,"trust":9,"fair":10} = expected {"money":8,"time":11,"privacy":10,"trust":9,"fair":10}
+PASS S7A: carpet bag shows the new totals
+PASS S7A: ledger has 3 rows (£Money−2 | Time+1 | Trust−1)
+PASS S7A: read-aloud card absent
+PASS S7A: reveal text "UK GDPR Article 22 gives you a real right not to b"
+PASS S7A: no template leaks in the screen text
+PASS S7A: Next button ready
+PASS S7B/overturned: deck laid out
+PASS S7B/overturned: Next appears after the draw
+PASS S7B/overturned: wallet {"money":11,"time":8,"privacy":10,"trust":11,"fair":13} = expected {"money":11,"time":8,"privacy":10,"trust":11,"fair":13}
+PASS S7B/overturned: carpet bag shows the new totals
+PASS S7B/overturned: ledger has 4 rows (£Money+1 | Time−2 | Trust+1 | Fairness+3)
+PASS S7B/overturned: read-aloud card absent
+PASS S7B/overturned: drawn card recapped
+PASS S7B/overturned: reveal text "UK GDPR Article 22 gives you a real right not to b"
+PASS S7B/overturned: no template leaks in the screen text
+PASS S7B/overturned: Next button ready
+PASS S7B/upheld: deck laid out
+PASS S7B/upheld: Next appears after the draw
+PASS S7B/upheld: wallet {"money":10,"time":8,"privacy":10,"trust":11,"fair":11} = expected {"money":10,"time":8,"privacy":10,"trust":11,"fair":11}
+PASS S7B/upheld: carpet bag shows the new totals
+PASS S7B/upheld: ledger has 3 rows (Time−2 | Trust+1 | Fairness+1)
+PASS S7B/upheld: read-aloud card absent
+PASS S7B/upheld: drawn card recapped
+PASS S7B/upheld: reveal text "UK GDPR Article 22 gives you a real right not to b"
+PASS S7B/upheld: no template leaks in the screen text
+PASS S7B/upheld: Next button ready
+PASS S7C/approved: deck laid out
+PASS S7C/approved: Next appears after the draw
+PASS S7C/approved: wallet {"money":11,"time":10,"privacy":8,"trust":9,"fair":9} = expected {"money":11,"time":10,"privacy":8,"trust":9,"fair":9}
+PASS S7C/approved: carpet bag shows the new totals
+PASS S7C/approved: ledger has 4 rows (£Money+1 | Privacy−2 | Trust−1 | Fairness−1)
+PASS S7C/approved: read-aloud card absent
+PASS S7C/approved: drawn card recapped
+PASS S7C/approved: reveal text "UK GDPR Article 22 gives you a real right not to b"
+PASS S7C/approved: no template leaks in the screen text
+PASS S7C/approved: Next button ready
+PASS S7C/declined: deck laid out
+PASS S7C/declined: Next appears after the draw
+PASS S7C/declined: wallet {"money":10,"time":10,"privacy":8,"trust":9,"fair":9} = expected {"money":10,"time":10,"privacy":8,"trust":9,"fair":9}
+PASS S7C/declined: carpet bag shows the new totals
+PASS S7C/declined: ledger has 3 rows (Privacy−2 | Trust−1 | Fairness−1)
+PASS S7C/declined: read-aloud card absent
+PASS S7C/declined: drawn card recapped
+PASS S7C/declined: reveal text "UK GDPR Article 22 gives you a real right not to b"
+PASS S7C/declined: no template leaks in the screen text
+PASS S7C/declined: Next button ready
+PASS S8A: wallet {"money":12,"time":12,"privacy":9,"trust":9,"fair":9} = expected {"money":12,"time":12,"privacy":9,"trust":9,"fair":9}
+PASS S8A: carpet bag shows the new totals
+PASS S8A: ledger has 5 rows (£Money+2 | Time+2 | Privacy−1 | Trust−1 | Fairness−1the charity never knows why the gift stopped)
+PASS S8A: note shown for fair
+PASS S8A: read-aloud card absent
+PASS S8A: no template leaks in the screen text
+PASS S8A: Next button ready
+PASS S8B: wallet {"money":11,"time":9,"privacy":9,"trust":11,"fair":10} = expected {"money":11,"time":9,"privacy":9,"trust":11,"fair":10}
+PASS S8B: carpet bag shows the new totals
+PASS S8B: ledger has 4 rows (£Money+1 | Time−1 | Privacy−1 | Trust+1)
+PASS S8B: read-aloud card absent
+PASS S8B: no template leaks in the screen text
+PASS S8B: Next button ready
+PASS S8C: wallet {"money":10,"time":7,"privacy":10,"trust":11,"fair":10} = expected {"money":10,"time":7,"privacy":10,"trust":11,"fair":10}
+PASS S8C: carpet bag shows the new totals
+PASS S8C: ledger has 3 rows (£Money0you miss the switching savings | Time−3 | Trust+1)
+PASS S8C: note shown for money
+PASS S8C: read-aloud card absent
+PASS S8C: no template leaks in the screen text
+PASS S8C: Next button ready
+PASS S9A: wallet {"money":12,"time":10,"privacy":8,"trust":10,"fair":9} = expected {"money":12,"time":10,"privacy":8,"trust":10,"fair":9}
+PASS S9A: carpet bag shows the new totals
+PASS S9A: ledger has 3 rows (£Money+2 | Privacy−2 | Fairness−1risk-pooling erodes; “thorny” households subsidise you)
+PASS S9A: note shown for fair
+PASS S9A: read-aloud card absent
+PASS S9A: reveal text "Garden Petal data is retained for 7 years."
+PASS S9A: no template leaks in the screen text
+PASS S9A: Next button ready
+PASS S9B: wallet {"money":9,"time":10,"privacy":10,"trust":11,"fair":11} = expected {"money":9,"time":10,"privacy":10,"trust":11,"fair":11}
+PASS S9B: carpet bag shows the new totals
+PASS S9B: ledger has 4 rows (£Money−1 | Privacy0keys kept | Trust+1 | Fairness+1)
+PASS S9B: note shown for privacy
+PASS S9B: read-aloud card absent
+PASS S9B: reveal text "Garden Petal data is retained for 7 years."
+PASS S9B: no template leaks in the screen text
+PASS S9B: Next button ready
+PASS S9C: wallet {"money":11,"time":9,"privacy":9,"trust":10,"fair":10} = expected {"money":11,"time":9,"privacy":9,"trust":10,"fair":10}
+PASS S9C: carpet bag shows the new totals
+PASS S9C: ledger has 3 rows (£Money+1 | Time−1 | Privacy−1)
+PASS S9C: read-aloud card absent
+PASS S9C: reveal text "Garden Petal data is retained for 7 years."
+PASS S9C: no template leaks in the screen text
+PASS S9C: Next button ready
+PASS S10A/bad: deck laid out
+PASS S10A/bad: Next appears after the draw
+PASS S10A/bad: wallet {"money":9,"time":11,"privacy":9,"trust":10,"fair":10} = expected {"money":9,"time":11,"privacy":9,"trust":10,"fair":10}
+PASS S10A/bad: carpet bag shows the new totals
+PASS S10A/bad: ledger has 3 rows (£Money−1 | Time+1 | Privacy−1)
+PASS S10A/bad: read-aloud card absent
+PASS S10A/bad: drawn card recapped
+PASS S10A/bad: no template leaks in the screen text
+PASS S10A/bad: Next button ready
+PASS S10A/flat: deck laid out
+PASS S10A/flat: Next appears after the draw
+PASS S10A/flat: wallet {"money":11,"time":11,"privacy":9,"trust":10,"fair":10} = expected {"money":11,"time":11,"privacy":9,"trust":10,"fair":10}
+PASS S10A/flat: carpet bag shows the new totals
+PASS S10A/flat: ledger has 3 rows (£Money+1 | Time+1 | Privacy−1)
+PASS S10A/flat: read-aloud card absent
+PASS S10A/flat: drawn card recapped
+PASS S10A/flat: no template leaks in the screen text
+PASS S10A/flat: Next button ready
+PASS S10A/good: deck laid out
+PASS S10A/good: Next appears after the draw
+PASS S10A/good: wallet {"money":13,"time":11,"privacy":9,"trust":10,"fair":10} = expected {"money":13,"time":11,"privacy":9,"trust":10,"fair":10}
+PASS S10A/good: carpet bag shows the new totals
+PASS S10A/good: ledger has 3 rows (£Money+3 | Time+1 | Privacy−1)
+PASS S10A/good: read-aloud card absent
+PASS S10A/good: drawn card recapped
+PASS S10A/good: no template leaks in the screen text
+PASS S10A/good: Next button ready
+PASS S10B/bad: deck laid out
+PASS S10B/bad: Next appears after the draw
+PASS S10B/bad: wallet {"money":8,"time":9,"privacy":9,"trust":12,"fair":10} = expected {"money":8,"time":9,"privacy":9,"trust":12,"fair":10}
+PASS S10B/bad: carpet bag shows the new totals
+PASS S10B/bad: ledger has 4 rows (£Money−2the adviser's fee | Time−1 | Privacy−1 | Trust+2)
+PASS S10B/bad: note shown for money
+PASS S10B/bad: read-aloud card absent
+PASS S10B/bad: drawn card recapped
+PASS S10B/bad: no template leaks in the screen text
+PASS S10B/bad: Next button ready
+PASS S10B/flat: deck laid out
+PASS S10B/flat: Next appears after the draw
+PASS S10B/flat: wallet {"money":9,"time":9,"privacy":9,"trust":12,"fair":10} = expected {"money":9,"time":9,"privacy":9,"trust":12,"fair":10}
+PASS S10B/flat: carpet bag shows the new totals
+PASS S10B/flat: ledger has 4 rows (£Money−1the adviser's fee | Time−1 | Privacy−1 | Trust+2)
+PASS S10B/flat: note shown for money
+PASS S10B/flat: read-aloud card absent
+PASS S10B/flat: drawn card recapped
+PASS S10B/flat: no template leaks in the screen text
+PASS S10B/flat: Next button ready
+PASS S10B/good: deck laid out
+PASS S10B/good: Next appears after the draw
+PASS S10B/good: wallet {"money":11,"time":9,"privacy":9,"trust":12,"fair":10} = expected {"money":11,"time":9,"privacy":9,"trust":12,"fair":10}
+PASS S10B/good: carpet bag shows the new totals
+PASS S10B/good: ledger has 4 rows (£Money+1the adviser's fee | Time−1 | Privacy−1 | Trust+2)
+PASS S10B/good: note shown for money
+PASS S10B/good: read-aloud card absent
+PASS S10B/good: drawn card recapped
+PASS S10B/good: no template leaks in the screen text
+PASS S10B/good: Next button ready
+PASS S10C: wallet {"money":8,"time":11,"privacy":10,"trust":10,"fair":10} = expected {"money":8,"time":11,"privacy":10,"trust":10,"fair":10}
+PASS S10C: carpet bag shows the new totals
+PASS S10C: ledger has 2 rows (£Money−2a quiet inflation card is stamped each round | Time+1)
+PASS S10C: note shown for money
+PASS S10C: read-aloud card Inflation card
+PASS S10C: no template leaks in the screen text
+PASS S10C: Next button ready
+A. 40 station paths swept
+PASS archetype alice reachable via ABCCCACACA: "The Alice Household"
+PASS archetype alice mirror: "Curious, adaptable, sometimes impulsive, sometimes wise: you treated each situation on its merits. That may be the most human profile of all."
+PASS archetype alice: dial needle target -64.8
+PASS archetype alice: split line
+PASS archetype gryphon reachable via BBCCCABBCB: "The Gryphon Household"
+PASS archetype gryphon mirror: "You paid green chips forward. Wonderland is slightly fairer because your family walked through it."
+PASS archetype gryphon: dial needle target 12.6
+PASS archetype gryphon: split line
+PASS archetype rabbit reachable via AAACABCBAC: "The White Rabbit Household"
+PASS archetype rabbit mirror: "You saved more time than anyone, and gave away nine silver keys. Did you notice?"
+PASS archetype rabbit: dial needle target -37.8
+PASS archetype rabbit: split line
+PASS archetype cheshire reachable via CCBACACCAA: "The Cheshire Cat Household"
+PASS archetype cheshire mirror: "Savvy. You optimised the Court. You always escaped, but the systems you escaped are still there for everyone else."
+PASS archetype cheshire: dial needle target -64.8
+PASS archetype cheshire: split line
+PASS archetype caterpillar reachable via CBBBCBBACB: "The Caterpillar Household"
+PASS archetype caterpillar mirror: "You asked “Who are YOU?” at every turn. Slowest through Wonderland, and you never drew a disaster card."
+PASS archetype caterpillar: dial needle target 12.6
+PASS archetype caterpillar: split line
+PASS archetype queen reachable via CCCAAAAABC: "The Queen of Hearts Household"
+PASS archetype queen mirror: "You trusted no machine and kept nine of your ten keys. You also paid the loyalty penalty at five stations. Distrust has a price too."
+PASS archetype queen: dial needle target -90.0
+PASS archetype queen: split line
+B. mirror wording at the edges:
+   You saved more time than anyone, and gave away no silver keys. Did you notice?
+   You saved more time than anyone, and gave away one silver key. Did you notice?
+   You saved more time than anyone, and gave away six silver keys. Did you notice?
+   You asked <em>&ldquo;Who are YOU?&rdquo;</em> at every turn. Slowest through Wonderland, and you never drew a disaster card.
+   You asked <em>&ldquo;Who are YOU?&rdquo;</em> at every turn. Slowest through Wonderland, and you drew only one disaster card.
+   You asked <em>&ldquo;Who are YOU?&rdquo;</em> at every turn. Slowest through Wonderland, and you drew only two disaster cards.
+   You trusted no machine and kept every key. You also paid the loyalty penalty at one station. Distrust has a price too.
+   You trusted no machine and kept seven of your ten keys. You also paid the loyalty penalty at five stations. Distrust has a price too.
+   You trusted no machine and kept every key. You also paid the loyalty penalty at two stations. Distrust has a price too.
+   Savvy. You gamed the Tea Party and optimised the Court. You always escaped, but the systems you escaped are still there for everyone else.
+   Savvy. You gamed the Tea Party. You always escaped, but the systems you escaped are still there for everyone else.
+   Savvy. You optimised the Court. You always escaped, but the systems you escaped are still there for everyone else.
+   Savvy. You found the angles wherever they were. You always escaped, but the systems you escaped are still there for everyone else.
+PASS rabbit key counts read correctly (no / one / six)
+PASS caterpillar disaster counts read correctly
+PASS queen keys and loyalty penalty read correctly (S7 A counts: averse and costs money)
+PASS cheshire wording follows what the family did
+PASS lead wording has no gaps across 70 station/household combinations
+C. lead wording samples:
+   {"parent":2}                               S2: no teenager is playing, so go with the majority | S9: the parents decide | S10: the parents decide
+   {"teen":2}                                 S2: the teenagers decide | S9: the teenagers decide | S10: no grandparent or parent is playing, so go with the majority
+   {"grandparent":2}                          S2: no teenager is playing, so go with the majority | S9: no teenager or parent is playing, so go with the majority | S10: the grandparents decide
+   {"parent":1,"teen":1}                      S2: the teenager decides | S9: the teenager and the parent decide together | S10: the parent decides
+   {"teen":1,"grandparent":1}                 S2: the teenager decides | S9: the teenager decides | S10: the grandparent decides
+   {"parent":2,"teen":1,"grandparent":1}      S2: the teenager decides | S9: the teenager and the parents decide together | S10: the grandparent and the parents decide together
+   {"parent":1,"grandparent":3}               S2: no teenager is playing, so go with the majority | S9: the parent decides | S10: the grandparents and the parent decide together
+PASS split pair wording: the parents / the parent and the teenager / the teenagers and the grandparent
+PASS CSV escapes quotes and commas and neutralises a formula: "'=cmd, ""quoted"" text"
+PASS facilitator counts 4 seeded passports
+PASS §7 flag: S1 (3 of 4 = 75% A) and S2 to S10 (100% B) flagged
+PASS older-version records listed
+PASS generation line averages the seeded dots
+PASS clear log asks for a second press
+PASS first press clears nothing
+PASS second press clears the log
+PASS back, drop a parent, forward: one row, dot kept, can enter
+PASS removed player's dot discarded: {"P1":25}
+PASS S10 mirror text reads only when held to the glass
+PASS S3 heat-fading paragraph fades
+PASS S6 voicemail Play works without errors
+PASS sound toggles off
+PASS sound setting survives a reload
+PASS full screen button does not throw
+
+SWEEP: 374 pass, 0 fail; page errors: none

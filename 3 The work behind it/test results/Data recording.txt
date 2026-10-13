@@ -1,0 +1,72 @@
+PASS family 1 (3 people): Yes at the ballot box says it was saved
+PASS family 1: a double tap on Yes still saves exactly one record
+PASS R on the thank-you screen goes back to the start and keeps the record
+PASS facilitator mid-day: 1 passport
+PASS family 2 (1 grandparent, with the 40-second hold): saved
+PASS thank-you screen returns to the start on its own; 2 records kept
+PASS family 3 reached the ballot box
+PASS family 3 walked away at the ballot box: game reset, nothing saved
+PASS family 4 pressed No: told nothing was saved
+PASS family 4: still 2 records
+PASS browser closed and reopened: both records still there
+PASS facilitator after reopening: 2 passports
+PASS CSV: 63 columns, 2 rows (63, 2)
+PASS family 1: id, start and finish times recorded
+PASS family 1: household size 2 adults, 1 teens, 0 grandparents
+PASS family 1: all ten choices match what was played (ABCAABCBAB)
+PASS family 1: agree/split recorded at every station (0101001001)
+PASS family 1: who voted what recorded at every station (e.g. P1:B P2:A T1:B)
+PASS family 1: ran-out-of-time record 0000000000
+PASS family 1: chance cards recorded where drawn (S5 genuine, S7 declined, S10 good)
+PASS family 1: final currencies match the carpet bag (14/8/1/15/6)
+PASS family 1: household type alice, calibrated 3
+PASS family 1: every person's entrance and exit dot recorded
+PASS family 1: averages by generation correct
+PASS family 1: reflection with quotes, commas, £ and an emoji kept exactly (line break becomes a space)
+PASS family 2: id, start and finish times recorded
+PASS family 2: household size 0 adults, 0 teens, 1 grandparents
+PASS family 2: all ten choices match what was played (BACBBABCAC)
+PASS family 2: single player, so split, votes and ran_out are left blank
+PASS family 2: chance cards recorded where drawn (S2 paid, S6 real, S7 upheld)
+PASS family 2: final currencies match the carpet bag (9/3/5/17/11)
+PASS family 2: household type alice, calibrated 2
+PASS family 2: every person's entrance and exit dot recorded
+PASS family 2: averages by generation correct
+PASS family 2: reflection that looks like a spreadsheet formula is made safe for Excel
+PASS Save results file: correct name, Excel marker, same table as on screen (wonderland-results-2026-10-22-0900.csv)
+PASS Clear log: one press does not delete anything
+PASS Clear log: the second press deletes every record
+PASS 12 players: one record
+PASS 12 players: id, start and finish times recorded
+PASS 12 players: household size 4 adults, 4 teens, 4 grandparents
+PASS 12 players: all ten choices match what was played (BBCACCABAC)
+PASS 12 players: agree/split recorded at every station (1000010000)
+PASS 12 players: who voted what recorded at every station (e.g. P1:B P2:B P3:B P4:B T1:B T2:B T3:B T4:B G1:B G2:B G3:B G4:B)
+PASS 12 players: ran-out-of-time record 0000000000
+PASS 12 players: chance cards recorded where drawn (none)
+PASS 12 players: final currencies match the carpet bag (6/10/6/10/5)
+PASS 12 players: household type queen, calibrated 2
+PASS 12 players: every person's entrance and exit dot recorded
+PASS 12 players: averages by generation correct
+PASS split at station 3 left to run out: ran_out 0010000000, split3 1
+PASS ran out: id, start and finish times recorded
+PASS ran out: household size 1 adults, 0 teens, 1 grandparents
+PASS ran out: all ten choices match what was played (ABCBBBBBBB)
+PASS ran out: agree/split recorded at every station (0010000000)
+PASS ran out: who voted what recorded at every station (e.g. P1:B G1:B)
+PASS ran out: ran-out-of-time record 0010000000
+PASS ran out: chance cards recorded where drawn (S7 upheld, S10 flat)
+PASS ran out: final currencies match the carpet bag (12/0/4/21/13)
+PASS ran out: household type caterpillar, calibrated 4
+PASS ran out: every person's entrance and exit dot recorded
+PASS ran out: averages by generation correct
+PASS storage blocked: the game still runs to the end and says honestly it could not save
+PASS storage blocked: facilitator panel opens and nothing crashes
+PASS web link: the game saves results when played from a web address
+PASS web link: Save results file works
+PASS web link: Copy CSV copies the whole table
+PASS the offline file keeps its own results: it does not see the web link's record (use one or the other at the stand)
+PASS 500 records already stored: the new family is kept and the oldest one drops off
+saved file: wonderland-results-2026-10-22-0900.csv
+
+69 of 69 pass; page errors: none

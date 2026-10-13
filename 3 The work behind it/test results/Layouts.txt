@@ -1,0 +1,3 @@
+Audited 150 screen states (25 states x 6 sizes).
+  no layout issues found
+page errors: none

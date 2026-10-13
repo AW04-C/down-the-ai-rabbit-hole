@@ -1,0 +1,35 @@
+PASS sandboxed: game loads inside the iframe
+   (sandboxed: localStorage throws; fullscreenEnabled false)
+PASS sandboxed: synthwave backdrop draws
+PASS sandboxed: Full screen button hidden (not allowed here)
+PASS sandboxed: start button works
+PASS sandboxed: sound toggle works (Sound off / Sound on)
+PASS sandboxed: plays through all ten stations to the hall
+PASS sandboxed: storage blocked, says so honestly ("This machine couldn't save your answers, so none were kept....")
+PASS sandboxed: facilitator panel opens ("0 passports in the ballot box")
+PASS sameorigin: game loads inside the iframe
+   (sameorigin: localStorage works; fullscreenEnabled true)
+PASS sameorigin: synthwave backdrop draws
+PASS sameorigin: Full screen button shown (allowed here)
+PASS sameorigin: start button works
+PASS sameorigin: sound toggle works (Sound off / Sound on)
+PASS sameorigin: plays through all ten stations to the hall
+PASS sameorigin: passport saved ("Saving your responses.")
+PASS sameorigin: facilitator panel opens ("1 passport in the ballot box")
+PASS sameorigin: no Save results file button inside a frame (downloads are blocked there)
+PASS sameorigin: Copy CSV responds ("Copied")
+PASS sameorigin: stored row matches the play
+PASS fullscreen: game loads inside the iframe
+   (fullscreen: localStorage works; fullscreenEnabled true)
+PASS fullscreen: synthwave backdrop draws
+PASS fullscreen: Full screen button shown (allowed here)
+PASS fullscreen: start button works
+PASS fullscreen: sound toggle works (Sound off / Sound on)
+PASS fullscreen: plays through all ten stations to the hall
+PASS fullscreen: passport saved ("Saving your responses.")
+PASS fullscreen: facilitator panel opens ("1 passport in the ballot box")
+PASS fullscreen: no Save results file button inside a frame (downloads are blocked there)
+PASS fullscreen: Copy CSV responds ("Copied")
+PASS fullscreen: stored row matches the play
+
+30 of 30 pass; errors: none
